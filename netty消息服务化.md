@@ -2,3 +2,4 @@
   - [github-netty-chat](https://github.com/im-qq/netty-chat)
   - [github-netty-chat-parent](https://github.com/zhanghaj00/netty-chat-parent)
   - [AvatarMQ](https://github.com/tang-jie/AvatarMQ)
+  - openfire架构思路: [Openfire源码分析](http://blog.csdn.net/fzzsh/article/details/7770644)
