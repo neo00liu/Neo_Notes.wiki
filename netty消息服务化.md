@@ -1,0 +1,4 @@
+- 参考：
+  - [github-netty-chat](https://github.com/im-qq/netty-chat)
+  - [github-netty-chat-parent](https://github.com/zhanghaj00/netty-chat-parent)
+  - [AvatarMQ](https://github.com/tang-jie/AvatarMQ)
